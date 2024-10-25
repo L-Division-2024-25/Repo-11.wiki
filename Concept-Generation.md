@@ -26,9 +26,9 @@
                   
                               **Morphological Chart**
 
-|Sl.no|Subfunctions|Mean 1|Mean 2|Mean 3|Mean 4|
+|Sl.no|Subfunctions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-|-|-|-|-|-|
-|1|rotation|servo motor|dc motor![Screenshot 2024-10-25 143801](https://github.com/user-attachments/assets/bc5f534a-6153-4277-8a41-488882ae6ef4)|stepper motor![image](https://github.com/user-attachments/assets/7587afab-a153-4339-b7f5-e117d45d30e4)|ball Joint|
+|1|rotation|![image](https://github.com/user-attachments/assets/fa497ac1-b08c-45ab-a692-08ab8906abe0)servo motor|![Screenshot 2024-10-25 143801](https://github.com/user-attachments/assets/bc5f534a-6153-4277-8a41-488882ae6ef4)Dc motor|![image](https://github.com/user-attachments/assets/7587afab-a153-4339-b7f5-e117d45d30e4)stepper motor|![image](https://github.com/user-attachments/assets/df1b61c1-6ca1-4043-8b62-b9d847b50d89)Gears|![image](https://github.com/user-attachments/assets/1101371c-6d5f-4e14-a3af-a5ad8988db8b)Ball joint|
 |2|Tracking|IR sensor|
 |3|grip|
 |4|control|
