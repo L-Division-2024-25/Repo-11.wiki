@@ -1,1 +1,5 @@
-![image](https://github.com/user-attachments/assets/8163117a-7d8d-4de1-a38a-3ce15e8c80ef)
+|Sl. No|Questions|Answers|Objective|Function|Constrains|
+|-|-|-|-|-|-|
+|1|Should the machine be automatic or manual?|Automatic|Yes|
+|2|How much weight should it hold?|Enough to hold a tab|Yes
+|3|What should be the size of the monitor gimbal?|Under 2ft x 2ft|
