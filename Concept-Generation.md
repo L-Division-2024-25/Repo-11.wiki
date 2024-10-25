@@ -25,8 +25,10 @@
 
                   
                               **Morphological Chart**
+
 |Sl.no|Subfunctions|Mean 1|Mean 2|Mean 3|Mean 4|
-|1|rotation|servo motor|dc motor|stepper motor|ball Joint|
+|-|-|-|-|-|-|
+|1|rotation|servo motor![Screenshot 2024-10-25 143801](https://github.com/user-attachments/assets/bc5f534a-6153-4277-8a41-488882ae6ef4)|dc motor|stepper motor|ball Joint|
 |2|Tracking|IR sensor|
 |3|grip|
 |4|control|
