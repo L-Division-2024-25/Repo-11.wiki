@@ -28,7 +28,7 @@
 
 |Sl.no|Subfunctions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|-|
-|1|rotation|servo motor|dc motor![Screenshot 2024-10-25 143801](https://github.com/user-attachments/assets/bc5f534a-6153-4277-8a41-488882ae6ef4)|stepper motor|ball Joint|
+|1|rotation|servo motor|dc motor![Screenshot 2024-10-25 143801](https://github.com/user-attachments/assets/bc5f534a-6153-4277-8a41-488882ae6ef4)|stepper motor![image](https://github.com/user-attachments/assets/7587afab-a153-4339-b7f5-e117d45d30e4)|ball Joint|
 |2|Tracking|IR sensor|
 |3|grip|
 |4|control|
