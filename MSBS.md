@@ -1,5 +1,5 @@
 Barrel Cam Mechanism Calculations:
-Mass of the upper base=4*36.972=147.888gms
+Mass of the upper base= `4*36.972`= 147.888gms
 Mass of the cover of the upper base==25.633
 Mass of the Lower base= 4mm=2*83.898=167.796
                         3mm=2*62.923=125.846
