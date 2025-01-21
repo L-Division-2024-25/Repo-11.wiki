@@ -40,3 +40,4 @@ Mass of Base of slant surface= 5.925gms
 
 # Bevel Gear Mechanism:
 
+
