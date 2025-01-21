@@ -37,23 +37,14 @@ Mass of Upper cube part=4*4.632=18.528gms
 
 Mass of Base of slant surface= 5.925gms
 
-
-<html>
-<body>
-<!--StartFragment-->
 Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m^3) | Unit Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) 
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Acrylic sheet | 1 | 1.8288 | 1.8288 | 0.001 | 1.0 | 0.016753 | 117 | 1.960101 | 
-Acrylic sheet | 2 | 0.15 | 0.11 | 0.004 | 1 | 0.000066| 117 | 0.00351 |
+-- | -- | -- | -- | -- | -- | -- | -- | -- 
+Acrylic sheet | 1 | 1.8288 | 1.8288 | 0.001 | 1.0 | 0.016753 | 117 | 1.960101 
+Acrylic sheet | 2 | 0.15 | 0.11 | 0.004 | 1 | 0.000066| 117 | 0.00351 
 Acrylic sheet | 2 | 0.15 | 0.1 | 0.002 | 0.75 | 0.00003 | 117 | 0.00351
-
-Nylon rod | 1 | 0.15 | 0.016 | - | - | 0.000037778 | 200 | 0.00755562 | 
+Nylon rod | 1 | 0.15 | 0.016 | - | - | 0.000037778 | 200 | 0.00755562 
 Nylon rod | 4 |    |    | - | - | - |0.0000245313 | 200 | 0.00490626
-
 Total |   |   |   |   |   |   |   | 1.97958288
 
-<!--EndFragment-->
-</body>
-</html>
 
 
